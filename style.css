@@ -1,0 +1,42 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body,html{
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url("https://images.unsplash.com/photo-1724626880523-40a52a6dc5a8?q=80&w=2232&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+    background-size: cover;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: wheat;
+    padding: 40px 40px;
+    border: 2px solid yellow;
+    border-radius: 10px;
+}
+.heading{
+    font-family: "Home Video";
+    font-size: 50px;
+}
+.textarea{
+    border: 5px solid black;
+    border-radius: 10px;
+}
+textarea{
+    padding: 20px 20px;
+    font-family: "Home Video";
+    font-size: 15px;
+}
